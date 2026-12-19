@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Segredos e certificados
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+
+# Calculadoras RTC (clones e builds Java gerados pelo scripts/setup_calculadoras.sh)
+calculadoras/
+calculadora-rtc-*/
+target/
+*.jar
+*.log
+
+# Notas fiscais reais (use só fixtures anonimizadas em tests/fixtures)
+notas/
+*.xml
+!tests/fixtures/*.xml
+
+# Editor / SO
+.idea/
+.vscode/
+.DS_Store

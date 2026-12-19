@@ -1,0 +1,28 @@
+Auditoria de cadastro  |  data ref. 2027-01-01  |  fonte GTIN: -
+8 produtos, 4 com erro, 2 para confirmar, 1 com Imposto Seletivo
+- 131044  COND PHILCO HW 30K 220/1QF  NCM 84151011  sugestão 000/000001
+- 131045  EVAP PHILCO HW 30K 220/1QF  NCM 84151011  sugestão 000/000001
+- 1  ARROZ TIPO 1 5KG  NCM 10063021  sugestão 200/200003 (confirmar)
+    [AVISO] AC-023: NCM tem benefício possível (anexo da LC 214 ou regra de produto), mas o cadastro usa tributação integral: possível imposto pago a mais (informado 000001, esperado 200003)
+      candidata 200/200003: Alíquota zero: Vendas de produtos destinados à alimentação humana (Anexo I)
+      candidata 200/200038: Alíquota reduzida em 60%: Fornecimento dos insumos agropecuários e aquícolas (Anexo IX)
+      candidata 515/515001: Diferimento com redução de alíquota: Operações, sujeitas a diferimento, com insumos agropecuários e aquícolas (Anexo IX) [depende do comprador/operação]
+- 2  CERVEJA LATA  NCM 22030000  sugestão 000/000001
+    [INFO] AC-030: NCM sujeita ao Imposto Seletivo: a nota precisa do grupo IS
+- 3  SEM NADA  NCM -  sugestão -
+    [ERRO] AC-002: Produto sem GTIN e sem NCM: não há como classificar
+    [ERRO] AC-020: cClassTrib não cadastrada (obrigatória em NF-e a partir de 2027)
+- 4  AR SPLIT  NCM 84151011  sugestão 000/000001
+    [ERRO] AC-022: NCM 84151011 não consta do anexo exigido pela cClassTrib 200003
+- 5  MEDICAMENTO X  NCM 30049099  sugestão 200/200032 (confirmar)
+    [ERRO] AC-020: cClassTrib não cadastrada (obrigatória em NF-e a partir de 2027)
+      candidata 200/200032: Alíquota reduzida em 60%: Fornecimento dos medicamentos registrados na Anvisa ou produzidos por farmácias de manipul [exige: medicamento registrado na Anvisa (ou manipulado)]
+      candidata 200/200009: Alíquota zero: Fornecimento dos medicamentos registrados na Anvisa [exige: medicamento registrado na Anvisa e sujeito à alíquota zero]
+      candidata 200/200030: Alíquota reduzida em 60%: Venda dos dispositivos médicos (Anexo IV)
+      candidata 200/200038: Alíquota reduzida em 60%: Fornecimento dos insumos agropecuários e aquícolas (Anexo IX)
+      candidata 200/200005: Alíquota zero: Fornecimento de dispositivos médicos para órgãos da administração pública e entidades de s [depende do comprador/operação]
+      candidata 515/515001: Diferimento com redução de alíquota: Operações, sujeitas a diferimento, com insumos agropecuários e aquícolas (Anexo IX) [depende do comprador/operação]
+- 6  GTIN RUIM  NCM -  sugestão -
+    [ERRO] AC-001: GTIN com dígito verificador inválido (informado 7899466435884, esperado GTIN válido)
+    [ERRO] AC-010: NCM ausente e não encontrada pelo GTIN
+    [ERRO] AC-020: cClassTrib não cadastrada (obrigatória em NF-e a partir de 2027)

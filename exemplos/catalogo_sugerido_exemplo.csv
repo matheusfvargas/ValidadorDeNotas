@@ -1,0 +1,9 @@
+﻿codigo;descricao;gtin;ncm_cadastro;ncm_sugerida;fonte_ncm;cest;cst_atual;cclasstrib_atual;cst_sugerido;cclasstrib_sugerida;precisa_confirmar;candidatas;imposto_seletivo;cativsn_atual;cativsn_sugerido;cativsn_motivo;erros
+131044;COND PHILCO HW 30K 220/1QF;7899466435883;84151011;84151011;cadastro;;000;000001;000;000001;não;;não;;;;
+131045;EVAP PHILCO HW 30K 220/1QF;7899466435876;84151011;84151011;cadastro;;000;000001;000;000001;não;;não;;;;
+1;ARROZ TIPO 1 5KG;7896006744115;10063021;10063021;cadastro;;000;000001;200;200003;sim;200/200003 200/200038 515/515001;não;;;;
+2;CERVEJA LATA;;22030000;22030000;cadastro;;000;000001;000;000001;não;;sim;;;;
+3;SEM NADA;;;;;;;;;;não;;não;;;;AC-002 AC-020
+4;AR SPLIT;7899466435883;84151011;84151011;cadastro;;200;200003;000;000001;não;;não;;;;AC-022
+5;MEDICAMENTO X;;30049099;30049099;cadastro;;;;200;200032;sim;200/200032 200/200009 200/200030 200/200038 200/200005 515/515001;não;;;;AC-020
+6;GTIN RUIM;7899466435884;;;;;;;;;não;;não;;;;AC-001 AC-010 AC-020

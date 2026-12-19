@@ -1,0 +1,14 @@
+Auditoria de cadastro  |  data ref. 2027-01-01  |  fonte GTIN: -
+5 produtos, 3 com erro, 1 para confirmar, 0 com Imposto Seletivo
+- 1  ARROZ TIPO 1 5KG  NCM 10063021  sugestão 200/200003 (confirmar)  cAtivSN 01
+    [ERRO] AC-041: cAtivSN não cadastrado (obrigatório por item no Simples Nacional) (informado -, esperado 01)
+      candidata 200/200003: Alíquota zero: Vendas de produtos destinados à alimentação humana (Anexo I)
+      candidata 200/200038: Alíquota reduzida em 60%: Fornecimento dos insumos agropecuários e aquícolas (Anexo IX)
+      candidata 515/515001: Diferimento com redução de alíquota: Operações, sujeitas a diferimento, com insumos agropecuários e aquícolas (Anexo IX) [depende do comprador/operação]
+- 2  CAMISETA  NCM 61091000  sugestão 000/000001  cAtivSN 01
+    [ERRO] AC-040: cAtivSN inexistente, não admitido em NF-e ou incompatível com a cClassTrib (informado 07, esperado 01)
+- 3  LIVRO  NCM 49019900  sugestão 000/000001  cAtivSN 90 (confirmar)
+- 4  CAMISETA  NCM 61091000  sugestão 000/000001  cAtivSN 01
+    [AVISO] AC-042: cAtivSN diferente do sugerido (revenda ou venda de mercadoria industrializada pelo contribuinte) (informado 02, esperado 01)
+- 5  ESTOJO FABRICADO  NCM 42021900  sugestão 000/000001  cAtivSN 01
+    [ERRO] AC-041: cAtivSN não cadastrado (obrigatório por item no Simples Nacional) (informado -, esperado 01)
